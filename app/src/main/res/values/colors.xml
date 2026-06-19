@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="input_text">#FF1F1F1F</color>
+    <color name="input_hint">#FF5F6368</color>
+</resources>

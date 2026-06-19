@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="add_button_text">Add</string>
+    <string name="ok_button_text">OK</string>
+    <string name="customer_name_hint">Customer name</string>
+    <string name="user_id_format">ID: %1$d</string>
+</resources>
